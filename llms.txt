@@ -1,0 +1,18 @@
+# CruxGate
+
+> Anti-sycophancy and Socratic cognitive guardrail for AI agents: deterministic R0-R7 disclosure contracts, Bayesian Value-of-Information (VOI) crux ranking, and runtime draft auditing that stop AI from spoiling derivations or flattering weak ideas.
+
+- Repository: https://github.com/Sunrich-HT/CruxGate
+- Runtime: Python 3.11+ standard library only (zero external dependencies)
+- Supported Agents: Claude Code, OpenAI Codex, Cursor, Gemini CLI, Antigravity, Windsurf, GitHub Copilot, Cline, Roo Code, and any MCP client.
+
+## Install
+- Universal Agent Skill: `npx skills add Sunrich-HT/CruxGate`
+- Claude Code Plugin Marketplace: `/plugin marketplace add Sunrich-HT/CruxGate`
+- Stdio MCP Server: `PYTHONPATH=src python3 -m crux_supervisor mcp`
+
+## Core Capabilities
+- `cruxgate contract`: Compute a typed R0-R7 disclosure ceiling, question budget, and `protected_work_ids` outside free-form prompt text.
+- `cruxgate audit-text`: Deterministically block `OWNERSHIP_LEAK`, `SYCOPHANTIC_AGREEMENT`, `PREMATURE_VERDICT`, `QUESTION_BUDGET_EXCEEDED`, and `UNSUPPORTED_CITATION`.
+- `cruxgate voi`: Rank candidate research ablations or decision questions by Bayesian Expected Value of Sample Information (EVSI) per unit cost.
+- `cruxgate map`: Render standalone HTML and Mermaid decision & flip-condition maps.

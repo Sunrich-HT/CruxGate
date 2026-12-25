@@ -1,0 +1,27 @@
+{
+  "prior": 0.50,
+  "decision_threshold": 0.70,
+  "candidates": [
+    {
+      "id": "matched_2x_state_control",
+      "question": "Does Integral DeltaNet still outperform a 2x-state-capacity KDA baseline at matched decoding latency?",
+      "p_obs_given_true": 0.90,
+      "p_obs_given_false": 0.15,
+      "cost": 1.2
+    },
+    {
+      "id": "lr_warmup_sweep",
+      "question": "Does sweeping warmup from 1k to 2k steps change perplexity by >0.05?",
+      "p_obs_given_true": 0.55,
+      "p_obs_given_false": 0.48,
+      "cost": 2.0
+    },
+    {
+      "id": "independent_slow_ema_ablation",
+      "question": "Does integrating S_t beat an independent slow-decay state updated directly from (k_t, v_t)?",
+      "p_obs_given_true": 0.85,
+      "p_obs_given_false": 0.20,
+      "cost": 0.8
+    }
+  ]
+}

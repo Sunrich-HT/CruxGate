@@ -1,0 +1,29 @@
+{
+  "name": "cruxgate",
+  "version": "1.0.0",
+  "description": "Deterministic disclosure contracts that stop AI agents from spoiling key derivations or flattering weak ideas.",
+  "author": {
+    "name": "Sunrich-HT",
+    "url": "https://github.com/Sunrich-HT"
+  },
+  "repository": "https://github.com/Sunrich-HT/CruxGate",
+  "license": "MIT",
+  "skills": [
+    "./skills/cruxgate",
+    "./skills/crux"
+  ],
+  "hooks": "./hooks/hooks.json",
+  "mcpServers": {
+    "cruxgate": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "crux_supervisor",
+        "mcp"
+      ],
+      "env": {
+        "PYTHONPATH": "${CLAUDE_PLUGIN_ROOT}/src"
+      }
+    }
+  }
+}

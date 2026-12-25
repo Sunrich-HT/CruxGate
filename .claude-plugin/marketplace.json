@@ -1,0 +1,15 @@
+{
+  "name": "cruxgate-marketplace",
+  "owner": {
+    "name": "Sunrich-HT",
+    "url": "https://github.com/Sunrich-HT"
+  },
+  "plugins": [
+    {
+      "name": "cruxgate",
+      "source": "./",
+      "description": "Deterministic R0-R7 disclosure contracts, Bayesian VOI crux ranker, and Stop-hook anti-sycophancy guard for paper reading, research, and decisions.",
+      "version": "1.0.0"
+    }
+  ]
+}

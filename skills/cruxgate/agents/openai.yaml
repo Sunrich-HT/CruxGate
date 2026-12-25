@@ -1,0 +1,5 @@
+interface:
+  display_name: "CruxGate"
+  short_description: "Stop AI from spoiling derivations or flattering weak ideas"
+  brand_color: "#0F766E"
+  default_prompt: "Use CruxGate to isolate the decisive crux, rank tests by Bayesian VOI, and protect my reasoning ownership."

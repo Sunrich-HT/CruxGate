@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "cruxgate": {
+      "command": "python3",
+      "args": ["-m", "crux_supervisor", "mcp"],
+      "env": {
+        "PYTHONPATH": "./src"
+      }
+    }
+  }
+}

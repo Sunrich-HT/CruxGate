@@ -1,0 +1,20 @@
+{
+  "goal": "Should we adopt Integral DeltaNet over standard KDA for 20K-context pretraining?",
+  "mode": "research",
+  "ceiling": 6,
+  "crux_kind": "causal",
+  "crux_question": "Do the LongBench and 20K extrapolation gains persist against a 2x-state-capacity KDA baseline at matched decoding latency?",
+  "leading_position": "Multi-timescale EMA over fast delta states mitigates memory collision without hurting local selectivity.",
+  "leading_weight": 62,
+  "strongest_alternative": "Doubling recurrent state memory (S_t + X_t) and +39% decoding latency account for the retrieval gain.",
+  "verdict": "Provisional lean toward multi-timescale EMA; settled adoption withheld pending state-matched control.",
+  "uncertainty": "Moderate — 1.3B/100B results are consistent across 5 suites, but capacity confound is untested.",
+  "flip_condition": "If 2x-state KDA closes >=75% of the LongBench/MK-NIAH gap at equal or lower decoding latency.",
+  "next_action": "Run 340M/15B 2x-state KDA and independent-slow-state ablations before scaling further.",
+  "rollback_condition": "Drop dual-state integration if decoding latency overhead exceeds 25% at matched accuracy.",
+  "evidence": [
+    {"status": "verified", "claim": "1.3B/100B Integral KDA improves LongBench 13.9 -> 15.0 and commonsense 54.6 -> 56.1."},
+    {"status": "verified", "claim": "Decoding latency increases by 39% (KDA) to 50% (GDN-2) due to second recurrent state."},
+    {"status": "asserted", "claim": "Integrating S_t is structurally superior to an independent slow linear-attention state."}
+  ]
+}

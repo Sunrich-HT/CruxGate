@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.Sunrich-HT/cruxgate",
+  "description": "Deterministic R0-R7 cognitive disclosure contracts, Bayesian VOI crux ranking, and anti-sycophancy prose auditing for AI agents.",
+  "status": "active",
+  "repository": {
+    "url": "https://github.com/Sunrich-HT/CruxGate",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "cruxgate",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
